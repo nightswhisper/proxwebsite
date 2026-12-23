@@ -1,7 +1,7 @@
 {
-  "name": "web-proxy",
-  "version": "1.0.0",
-  "description": "Simple web proxy (like croxyproxy) using Node Unblocker, ready for Render",
+  "name": "advanced-web-proxy",
+  "version": "2.0.0",
+  "description": "Croxyproxy-style web proxy for Render using Node Unblocker",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
