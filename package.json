@@ -1,0 +1,16 @@
+{
+  "name": "web-proxy",
+  "version": "1.0.0",
+  "description": "Simple web proxy (like croxyproxy) using Node Unblocker, ready for Render",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.0",
+    "unblocker": "^2.3.0"
+  }
+}
